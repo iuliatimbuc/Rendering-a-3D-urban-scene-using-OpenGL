@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\Salvari C\AN_3\PG\Proiect\PG4\main.cpp(568,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Salvari C\AN_3\PG\Proiect\PG4\main.cpp(569,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  PG4.vcxproj -> D:\Salvari C\AN_3\PG\Proiect\x64\Debug\PG4.exe

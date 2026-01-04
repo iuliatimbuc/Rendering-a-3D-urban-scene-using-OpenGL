@@ -1,0 +1,222 @@
+# Blender 5.0.1 MTL File: 'city.blend'
+# www.blender.org
+
+newmtl Basketball
+Ns 476.100006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_5.png
+
+newmtl CityProps
+Ns 640.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_2.png
+
+newmtl CityProps1GLOW
+Ns 640.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_2.png
+map_Ke textures/Image_2.png
+
+newmtl Clinic
+Ns 504.100067
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_6.png
+
+newmtl FillerBuildings1
+Ns 384.399994
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_1.png
+
+newmtl FillerBuildings1GLOW
+Ns 547.600037
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_1.png
+
+newmtl FishFactory
+Ns 372.100006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_10.png
+
+newmtl FishFactory1GLOW
+Ns 864.900024
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_10.png
+map_Ke textures/Image_10.png
+
+newmtl GreenGlow
+Ns 640.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.002740 1.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.032547 1.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl LMProjects
+Ns 435.599945
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_8.png
+
+newmtl LMProjects1GLOW
+Ns 883.599976
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_8.png
+map_Ke textures/Image_8.png
+
+newmtl Laundrymat
+Ns 313.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_9.png
+
+newmtl Paramount
+Ns 184.900009
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_0.png
+
+newmtl Paramount1GLOW
+Ns 291.599945
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_0.png
+map_Ke textures/Image_0.png
+
+newmtl Pawnshop
+Ns 435.599945
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_11.png
+
+newmtl Pawnshop1GLOW
+Ns 640.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_11.png
+map_Ke textures/Image_11.png
+
+newmtl RedGLOW
+Ns 640.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 1.000000 0.010743 0.010743
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl RoadsGround
+Ns 396.899994
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_7.png
+
+newmtl Tire
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_4.png
+
+newmtl WhiteGlow
+Ns 640.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 1.000000 1.000000 1.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl WhiteGlow1
+Ns 640.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 1.000000 1.000000 0.485813
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl elise
+Ns 846.400024
+Ka 0.740000 0.740000 0.740000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Image_3.png
+map_Ke textures/Image_3.png
